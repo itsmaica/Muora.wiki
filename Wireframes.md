@@ -1,2 +1,5 @@
-Login Form
+# Login Form
 ![Screenshot 2023-07-26 at 9 59 30 AM](https://github.com/itsmaica/Moura/assets/66566925/6293b2ac-1339-4818-ad39-d9592f0e9937)
+
+# Signup Form
+![Screenshot 2023-07-26 at 11 21 14 AM](https://github.com/itsmaica/Moura/assets/66566925/15d01ace-cb8f-4bad-a1c0-93489bc1b5fe)
