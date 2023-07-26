@@ -10,5 +10,11 @@
 # Feed View
 ![Screenshot 2023-07-26 at 11 26 31 AM](https://github.com/itsmaica/Moura/assets/66566925/bf2aaa0a-4bdf-41ea-b3e1-6508817c3304)
 
-# Post/Question Modal
+# Post / Question Modal
 ![Screenshot 2023-07-26 at 11 35 53 AM](https://github.com/itsmaica/Moura/assets/66566925/ddfde3c9-2167-4413-9f61-552c2629188d)
+
+# Questions for you / Answer Modal
+![Screenshot 2023-07-26 at 11 37 25 AM](https://github.com/itsmaica/Moura/assets/66566925/eb23e66e-88ce-4223-9fca-16e292c0876e)
+![Screenshot 2023-07-26 at 11 37 17 AM](https://github.com/itsmaica/Moura/assets/66566925/a3642154-fbd8-41c6-b4ce-ae55aa58d056)
+
+ 
