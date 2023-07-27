@@ -19,3 +19,6 @@
 
 # Question Component
 ![Screenshot 2023-07-26 at 9 24 05 PM](https://github.com/itsmaica/Muora/assets/66566925/eed894d3-9283-4491-b2ee-5df28e652964)
+![Screenshot 2023-07-27 at 2 20 24 PM](https://github.com/itsmaica/Muora/assets/66566925/db5d6dd6-dd50-4d7d-ae6b-5c8dde709a2d)
+
+
