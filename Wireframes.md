@@ -17,4 +17,5 @@
 ![Screenshot 2023-07-26 at 11 37 25 AM](https://github.com/itsmaica/Moura/assets/66566925/eb23e66e-88ce-4223-9fca-16e292c0876e)
 ![Screenshot 2023-07-26 at 11 37 17 AM](https://github.com/itsmaica/Moura/assets/66566925/a3642154-fbd8-41c6-b4ce-ae55aa58d056)
 
- 
+# Question Component
+![Screenshot 2023-07-26 at 9 24 05 PM](https://github.com/itsmaica/Muora/assets/66566925/eed894d3-9283-4491-b2ee-5df28e652964)
